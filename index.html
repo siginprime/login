@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rudnik Soluções e Tecnologia</title>
+  <style>
+    body { margin:0; font-family: sans-serif; }
+    header { background:#004400; color:white; padding:20px; text-align:center; }
+    nav { background:#006600; display:flex; justify-content:center; }
+    nav button { background:none; border:none; color:white; padding:15px; cursor:pointer; font-size:1em; }
+    section { padding:50px 20px; }
+    .sobre { background:#f0f0f0; }
+    .atividades { background:#ffffff; }
+    .contato { background:#f8f8f8; }
+    .localizacao { background:#e0e0e0; }
+    footer { background:#303030; color:white; text-align:center; padding:20px; }
+    h2 { margin-top:0; }
+    .card { margin:20px 0; padding:20px; border-radius:8px; background:white; box-shadow:0 2px 6px rgba(0,0,0,0.2); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rudnik Soluções e Tecnologia</h1>
+  <p>Rudnik Comércio Varejista e Atacadista de Máquinas Agrícolas LTDA</p>
+  <p>Av. Brunislau Blonkovski, 786, Centro – Santa Terezinha SC · (47) 3556-0018</p>
+</header>
+
+<nav>
+  <button onclick="scrollToSection('sobre')">Sobre</button>
+  <button onclick="scrollToSection('atividades')">Atividades</button>
+  <button onclick="scrollToSection('contato')">Contato</button>
+  <button onclick="scrollToSection('localizacao')">Localização</button>
+</nav>
+
+<section id="sobre" class="sobre">
+  <h2>Sobre</h2>
+  <div class="card">
+    <p><strong>CNPJ:</strong> 28.376.254/0001-28</p>
+    <p><strong>Data de Abertura:</strong> 09/08/2017</p>
+    <p><strong>Capital Social:</strong> R$ 500.000,00</p>
+    <p><strong>Status:</strong> Ativa</p>
+    <p><strong>Sócio-Administrador:</strong> Elcio Rudnik</p>
+    <p><strong>Natureza Jurídica:</strong> Sociedade Empresária Limitada</p>
+  </div>
+</section>
+
+<section id="atividades" class="atividades">
+  <h2>Atividades (CNAEs)</h2>
+  <div class="card">
+    <p><strong>Principal:</strong> 47.89-0-99 – Comércio varejista de outros produtos não especificados anteriormente</p>
+    <p><strong>Secundárias:</strong></p>
+    <ul>
+      <li>27.31-7-00 – Fabricação de equipamentos para distribuição/controle de energia elétrica</li>
+      <li>43.21-5-00 – Instalação e manutenção elétrica</li>
+      <li>46.61-3-00 – Atacadista de máquinas agropecuárias e peças</li>
+      <li>46.69-9-99 – Atacadista de máquinas e equipamentos não especificados</li>
+      <li>46.71-1-00 – Atacadista de madeira e derivados</li>
+      <li>46.73-7-00 – Atacadista de material elétrico</li>
+      <li>47.42-3-00 – Varejista de material elétrico</li>
+      <li>47.44-0-01 – Varejista de ferragens e ferramentas</li>
+      <li>47.44-0-02 – Varejista de madeira e artefatos</li>
+      <li>49.30-2-02 – Transporte rodoviário de carga inter/interestadual/internacional</li>
+      <li>73.19-0-02 – Promoção de vendas</li>
+      <li>73.19-0-03 – Marketing direto</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contato" class="contato">
+  <h2>Contato</h2>
+  <div class="card">
+    <p><strong>Telefone / WhatsApp:</strong> (47) 3556-0018</p>
+    <p><strong>E-mail:</strong> contato@rudniksolucoes.com.br</p>
+    <p><strong>Endereço:</strong> Rua Brunislau Blonkovski, 786 – Centro – Santa Terezinha/SC – CEP 89199-000</p>
+  </div>
+</section>
+
+<section id="localizacao" class="localizacao">
+  <h2>Localização</h2>
+  <div class="card">
+    <!-- Insere o map embed do Google aqui -->
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3437.1234567890123!2d-49.4381234!3d-26.7612345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e42abcdef12345%3ARudnik+Solu%C3%A7%C3%B5es!5e0!3m2!1spt-BR!2sbr!4v0000000000000"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© Rudnik Soluções e Tecnologia – Todos os direitos reservados.</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
